@@ -1,0 +1,45 @@
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100vw;
+    margin-top: 25px;
+}
+
+
+.team1container {
+    display:flex;
+    flex-direction: column;
+}
+
+.team2container {
+    display:flex;
+    flex-direction: column;
+}
+
+.inputbuttoncontainer {
+    display:flex;
+    flex-direction: row;
+    gap: 25px;
+
+}
+
+.team1input, .team2input, .playerinput {
+    width: 250px;
+    height: 25px;
+}
+
+.team1button, .team2button, .playerbutton {
+    width: 150px;
+    height: 30px;
+}
+
+.team1, .team2 {
+
+}
+
+.playerbtninputcontainer {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
